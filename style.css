@@ -1,0 +1,42 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:#020617;
+
+  color:white;
+
+  font-family:sans-serif;
+
+  padding:40px;
+}
+
+.portfolio h1{
+  text-align:center;
+
+  margin-bottom:40px;
+
+  font-size:60px;
+}
+
+.cards{
+  display:grid;
+
+  grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+
+  gap:25px;
+}
+
+.card{
+  background:#111827;
+
+  padding:40px;
+
+  border-radius:20px;
+
+  text-align:center;
+}
